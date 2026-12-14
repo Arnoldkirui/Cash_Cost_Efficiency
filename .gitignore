@@ -1,0 +1,14 @@
+# RStudio and R session files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+
+# Shiny deployment records (created by rsconnect)
+rsconnect/
+app/rsconnect/
+
+# OS files
+.DS_Store
+Thumbs.db
